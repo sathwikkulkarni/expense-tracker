@@ -1,0 +1,8 @@
+# CLI Expense Tracker
+A simple command-line expense tracker built in Python with persistent JSON storage.
+
+## Features
+- Add expenses with amount, category, and notes
+- View all recorded expenses
+- Calculate total spending
+- Automatically saves data to `expenses.json`
